@@ -1,0 +1,19 @@
+CREATE DATABASE IF NOT EXISTS webpro;
+USE webpro;
+
+CREATE TABLE IF NOT EXISTS pengguna_jalansafe (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    username VARCHAR(255) NOT NULL,
+    email VARCHAR(255) NOT NULL UNIQUE,
+    password VARCHAR(255) NOT NULL
+);
+
+CREATE TABLE IF NOT EXISTS laporan_jalan (
+    id_laporan INT AUTO_INCREMENT PRIMARY KEY,
+    nama_pelapor VARCHAR(255) NOT NULL,
+    lokasi TEXT NOT NULL,
+    kategori VARCHAR(100) NOT NULL,
+    keterangan TEXT NOT NULL,
+    foto VARCHAR(255) DEFAULT NULL,
+    waktu DATETIME DEFAULT CURRENT_TIMESTAMP
+);

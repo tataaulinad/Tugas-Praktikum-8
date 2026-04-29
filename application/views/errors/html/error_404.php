@@ -1,0 +1,1 @@
+<?php echo "<h2>404 - Halaman tidak ditemukan</h2>"; ?>
